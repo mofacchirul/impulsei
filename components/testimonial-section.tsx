@@ -16,7 +16,7 @@ const testimonials = [
     position: "CTO",
     company: "TechVision Inc.",
     avatar:
-      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=2787&auto=format&fit=crop&w=100&h=100&crop=faces&fit=crop",
+      "https://i.postimg.cc/m233mXBt/pexels-marta-klement-636760-1438081.jpg",
   },
   {
     id: 2,
@@ -26,7 +26,7 @@ const testimonials = [
     position: "Founder",
     company: "Nexus Startups",
     avatar:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2787&auto=format&fit=crop&w=100&h=100&crop=faces&fit=crop",
+      "https://i.postimg.cc/Fscfp7bp/pexels-silverkblack-30535785.jpg",
   },
   {
     id: 3,

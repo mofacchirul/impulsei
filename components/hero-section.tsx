@@ -6,6 +6,7 @@ import { motion } from "framer-motion"
 import { ArrowRight, CheckCircle } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import PulseEffect from "@/components/pulse-effect"
+import Link from "next/link"
 
 export default function HeroSection() {
   const [mounted, setMounted] = useState(false)
@@ -40,7 +41,7 @@ export default function HeroSection() {
               <span className="text-purple-500 mr-1">•</span> Welcome to Impulse
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 text-white">
-              Innovative Software Solutions with <span className="text-purple-500">Impulse</span>
+              Innovative Software Solutions with <span className="text-purple-500">Impulseia</span>
             </h1>
             <p className="text-white/80 text-lg mb-8 max-w-xl mx-auto lg:mx-0">
               We help businesses transform and grow with cutting-edge software solutions tailored to their unique needs
@@ -48,14 +49,16 @@ export default function HeroSection() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-8">
+              <Link href={"/contact"} >
               <Button
                 size="lg"
                 className="bg-purple-600 hover:bg-purple-700 gap-2"
                 onClick={() => document.getElementById("services")?.scrollIntoView({ behavior: "smooth" })}
               >
-                Get Started
+               Contack
                 <ArrowRight className="h-4 w-4" />
               </Button>
+              </Link>
               <Button
                 variant="outline"
                 size="lg"

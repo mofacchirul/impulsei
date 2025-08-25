@@ -1,5 +1,5 @@
 'use client';
-
+import logo from "../../app/assest/impulseaia.png"
 import { MenuIcon, Zap, Moon, Sun } from "lucide-react";
 import { useState } from "react";
 import Link from "next/link";
@@ -11,6 +11,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { ModeToggle } from "./modeToggle";
+import Image from "next/image";
 
 const Navbar = () => {
   
@@ -31,8 +32,19 @@ const Navbar = () => {
       <div className="container flex h-16 items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2">
-          <Zap className="h-6 w-6 text-purple-500" />
-          <span className="text-xl font-bold text-white">Impulse</span>
+     <Image src={logo} alt="My Logo" className="w-full filter 
+          brightness-[1.4] contrast-[1.4] 
+          dark:brightness-[1.7] dark:contrast-[1.3] 
+          drop-shadow-[0_0_2px_rgba(255,255,255,1)] 
+          dark:drop-shadow-[0_0_2px_rgba(255,255,255,1)] 
+          drop-shadow-[0_0_4px_rgba(255,255,255,0.8)] 
+          dark:drop-shadow-[0_0_4px_rgba(255,255,255,0.9)] 
+          drop-shadow-[0_0_7px_rgb(114,194,252)] 
+          dark:drop-shadow-[0_0_10px_rgb(114,194,252)] 
+          drop-shadow-[0_0_15px_rgba(138,92,246,0.842)] 
+          dark:drop-shadow-[0_0_15px_rgba(138,92,246,0.6)] 
+          saturate-150 dark:saturate-200
+          lg:max-w-[200px] max-w-32" />
         </Link>
 
         {/* Desktop Menu */}

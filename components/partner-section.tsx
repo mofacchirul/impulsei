@@ -61,7 +61,7 @@ export default function PartnerSection() {
             src={partner.logo || "/placeholder.svg"}
             alt={partner.name}
             width={150}
-            height={60}
+            height={10}
             className="h-12 w-auto object-contain"
           />
         </motion.div>

@@ -9,10 +9,10 @@ import Link from "next/link"
 const team = [
   {
     name: "Omar Rayhan Udiin",
-    position: "CEO & Founder",
-    bio: "With over 15 years of experience in software development and technology leadership.",
+    position: "Backend Developer | Python | Django",
+    bio: "With over 4 years of experience in software development and technology leadership.",
     image:
-      "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=2787&auto=format&fit=crop&w=400&h=400&crop=faces&fit=crop",
+      "https://i.postimg.cc/jqX7vTGL/Whats-App-Image-2025-08-10-at-21-06-31-156bcc6a.jpg",
     social: {
       twitter: "#",
       linkedin: "#",
@@ -20,11 +20,11 @@ const team = [
     },
   },
   {
-    name: "Armanul haque",
-    position: "CTO",
+    name: "Armanul Haque",
+    position: "Frontend Developer | React | Next.js",
     bio: "Jamie leads our technical strategy and oversees all development projects.",
     image:
-      "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2788&auto=format&fit=crop&w=400&h=400&crop=faces&fit=crop",
+      "https://i.postimg.cc/2y2L5d44/Whats-App-Image-2025-08-10-at-21-08-26-d27aaf90.jpg",
     social: {
       twitter: "#",
       linkedin: "#",
@@ -33,11 +33,12 @@ const team = [
   },
   {
     name: "Mofaccharul Hoque",
-    position: "Lead Developer",
+    position: "Frontend Developer | React | Next.js",
     bio: "Sam specializes in full-stack development and has led numerous complex projects.",
     image:
-      "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=2787&auto=format&fit=crop&w=400&h=400&crop=faces&fit=crop",
+      "https://i.postimg.cc/4N0bbZ9p/Whats-App-Image-2025-08-13-at-00-15-53-6993360d.jpg",
     social: {
+      twitter: "#",
       linkedin: "#",
       github: "#",
     },

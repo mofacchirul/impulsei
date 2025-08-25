@@ -43,15 +43,16 @@ const page = () => {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <Card className="group overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12  gap-8">
+             <div className='col-span-8 '>
+               <Card className="group mb-5 overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
                 <div className="relative overflow-hidden">
                   <Image
                     src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop"
                     alt="Project 1"
                     width={600}
                     height={400}
-                    className="object-cover aspect-[4/3] transition-transform duration-500 group-hover:scale-110"
+                    className="object-cover aspect-[4/3] transition-transform duration-500 w-full group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                     <Button
@@ -74,15 +75,14 @@ const page = () => {
                   </p>
                 </CardContent>
               </Card>
-
-              <Card className="group overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
+                 <Card className="group overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
                 <div className="relative overflow-hidden">
                   <Image
                     src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?q=80&w=2070&auto=format&fit=crop"
                     alt="Project 2"
                     width={600}
                     height={400}
-                    className="object-cover aspect-[4/3] transition-transform duration-500 group-hover:scale-110"
+                    className="object-cover w-full aspect-[4/3] transition-transform duration-500 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                     <Button
@@ -105,8 +105,12 @@ const page = () => {
                   </p>
                 </CardContent>
               </Card>
+             </div>
 
-              <Card className="group overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
+              <div className='col-span-4  '>
+             
+
+              <Card className="group mb-4 overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300 ">
                 <div className="relative overflow-hidden">
                   <Image
                     src="https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=2070&auto=format&fit=crop"
@@ -137,7 +141,7 @@ const page = () => {
                 </CardContent>
               </Card>
 
-              <Card className="group overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
+              <Card className="group mb-4 overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
                 <div className="relative overflow-hidden">
                   <Image
                     src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?q=80&w=2070&auto=format&fit=crop"
@@ -168,7 +172,7 @@ const page = () => {
                 </CardContent>
               </Card>
 
-              <Card className="group overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
+              <Card className="group mb-4 overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
                 <div className="relative overflow-hidden">
                   <Image
                     src="https://images.unsplash.com/photo-1573164713988-8665fc963095?q=80&w=2069&auto=format&fit=crop"
@@ -199,7 +203,7 @@ const page = () => {
                 </CardContent>
               </Card>
 
-              <Card className="group overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
+              <Card className="group mb-4 overflow-hidden border-zinc-800 bg-zinc-900/50 hover:border-purple-500/50 transition-all duration-300">
                 <div className="relative overflow-hidden">
                   <Image
                     src="https://images.unsplash.com/photo-1616469829941-c7200edec809?q=80&w=2070&auto=format&fit=crop"
@@ -229,6 +233,7 @@ const page = () => {
                   </p>
                 </CardContent>
               </Card>
+              </div>
             </div>
 
             <div className="flex justify-center mt-12">
@@ -237,7 +242,7 @@ const page = () => {
                 className="bg-purple-600 hover:bg-purple-700"
                 onClick={() => alert("More projects coming soon!")}
               >
-                View All Projects
+                Explore Full Portfolio
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
             </div>
